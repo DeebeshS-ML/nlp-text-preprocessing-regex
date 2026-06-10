@@ -1,122 +1,126 @@
-# NLP Text Preprocessing with Regular Expressions
+# SMS Spam Classification using NLP
 
 ## Overview
 
-This project explores the fundamental concepts of Natural Language Processing (NLP) using Python. It focuses on regular expressions and text preprocessing techniques that are commonly used in text analytics and machine learning applications.
+This project focuses on building a Natural Language Processing (NLP) model to classify SMS messages as Spam or Ham (Non-Spam).
 
-The notebook demonstrates how pattern matching can be used to extract, clean, and process textual data efficiently.
+The project demonstrates various text preprocessing techniques and feature extraction methods commonly used in NLP applications.
+
+---
+
+## Problem Statement
+
+Spam messages are unwanted messages that can affect user experience and security. The objective of this project is to build a machine learning model capable of automatically identifying whether an SMS message is spam or ham.
 
 ---
 
 ## Objectives
 
-* Understand the fundamentals of Natural Language Processing.
-* Learn Regular Expressions (Regex) and pattern matching.
-* Explore different regex operators and quantifiers.
-* Understand character sets and meta sequences.
-* Apply text preprocessing techniques using Python.
+* Perform text preprocessing.
+* Clean and normalize text data.
+* Convert text into numerical features.
+* Train machine learning models.
+* Classify messages into Spam or Ham categories.
 
 ---
 
-## Topics Covered
+## NLP Techniques Used
 
-### Regular Expressions
+### Text Preprocessing
 
-* Pattern Matching
-* Search Operations
-* Quantifiers
+* Lowercase conversion
+* Tokenization
+* Stopword Removal
+* Stemming
+* Lemmatization
+* Regular Expressions
 
-  * ?
-  * *
-  * *
-  * {m,n}
+### Feature Engineering
 
-### Anchors
-
-* ^
-* $
-
-### Wildcards
-
-* Dot (.)
-
-### Character Sets
-
-* [abc]
-* [a-z]
-* [A-Z]
-* [0-9]
-
-### Meta Sequences
-
-* \d
-* \D
-* \w
-* \W
-* \s
-* \S
+* Bag of Words
+* CountVectorizer
+* TF-IDF Vectorizer
 
 ---
 
-## Technologies Used
+## Libraries Used
 
 * Python
-* Regular Expressions (re)
-* Jupyter Notebook
+* Pandas
+* NumPy
+* NLTK
+* Scikit-Learn
+* Matplotlib
+* Seaborn
+
+---
+
+## Workflow
+
+1. Data Cleaning
+2. Exploratory Data Analysis
+3. Text Preprocessing
+4. Tokenization
+5. Stemming and Lemmatization
+6. Feature Extraction
+7. Model Building
+8. Model Evaluation
 
 ---
 
 ## Project Structure
 
 ```text
-nlp-text-preprocessing-regex
+sms-spam-classification-nlp
 │
-├── NLP_Text_Preprocessing.ipynb
+├── data/
+├── sms_spam_classifier.ipynb
+├── requirements.txt
 ├── README.md
-└── requirements.txt
+└── images/
 ```
 
 ---
 
 ## Skills Demonstrated
 
-* Text Processing
-* Pattern Matching
-* Data Cleaning
+* Natural Language Processing
+* Text Cleaning
+* Tokenization
 * Regular Expressions
-* NLP Fundamentals
-* Python Programming
+* Stemming
+* Lemmatization
+* Count Vectorization
+* TF-IDF Vectorization
+* Machine Learning
+* Feature Engineering
 
 ---
 
 ## Applications
 
-These techniques are widely used in:
-
-* Spam Detection
-* Sentiment Analysis
+* Email Spam Filtering
+* SMS Spam Detection
 * Chatbots
-* Information Extraction
-* Search Engines
+* Sentiment Analysis
 * Text Classification
-* Named Entity Recognition (NER)
+* Information Retrieval
 
 ---
 
 ## Future Improvements
 
-* Tokenization
-* Stopword Removal
-* Stemming
-* Lemmatization
-* TF-IDF Vectorization
-* Word Embeddings
-* Text Classification Models
+* Word2Vec Embeddings
+* GloVe Embeddings
+* LSTM Models
+* BERT Transformers
+* Hyperparameter Tuning
+* Model Deployment using Streamlit
 
 ---
 
 ## Author
 
-**Deebesh Sundar**
+Deebesh Sundar
 
-QA Automation Engineer | Machine Learning & Data Science Practitioner
+Machine Learning & Data Science Practitioner
